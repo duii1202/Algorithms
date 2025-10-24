@@ -1,0 +1,3 @@
+Không nên lưu vào LinkedList tại vì dể truy cập 1 phần tử trong LinkedList thì cần duyệt những phần tử
+trước nó, nên thời gian truy cập phần tử đã là O(n). Trong khi đó lưu bằng Array thì truy cập chỉ cần O(1)
+=> Nên lưu vào Array
